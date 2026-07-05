@@ -1,0 +1,191 @@
+import { Property } from "@/types";
+
+export const properties: Property[] = [
+  {
+    id: "1",
+    slug: "marina-gate-2-bed-dubai-marina",
+    title: "Two-Bedroom Waterfront Apartment, Marina Gate",
+    type: "Apartment",
+    status: "Ready",
+    purpose: "Buy",
+    price: 2450000,
+    currency: "AED",
+    location: "Dubai Marina",
+    community: "Dubai Marina",
+    developerSlug: "emaar",
+    developerName: "Emaar Properties",
+    bedrooms: 2,
+    bathrooms: 3,
+    sizeSqft: 1340,
+    completionDate: "Handed over",
+    serviceChargeSqft: 18.5,
+    rentalEstimateAed: 165000,
+    expectedYieldPct: 6.7,
+    goldenVisaEligible: false,
+    lifestyleTags: ["Waterfront", "Family Living", "Metro Access"],
+    images: [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=1200",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=1200",
+    ],
+    description:
+      "A full-floor-to-ceiling waterfront two-bedroom in Marina Gate, with direct Marina promenade views, two dedicated parking spaces, and access to a full resort-style amenity floor. Rented until Q1 next year at AED 155,000, with strong renewal history.",
+    featured: true,
+  },
+  {
+    id: "2",
+    slug: "sobha-hartland-villa-mbr-city",
+    title: "Four-Bedroom Villa, Sobha Hartland",
+    type: "Villa",
+    status: "Ready",
+    purpose: "Buy",
+    price: 6200000,
+    currency: "AED",
+    location: "MBR City",
+    community: "Sobha Hartland",
+    developerSlug: "sobha",
+    developerName: "Sobha Realty",
+    bedrooms: 4,
+    bathrooms: 5,
+    sizeSqft: 4100,
+    completionDate: "Handed over",
+    serviceChargeSqft: 6.2,
+    rentalEstimateAed: 340000,
+    expectedYieldPct: 5.5,
+    goldenVisaEligible: true,
+    lifestyleTags: ["Family Living", "Golden Visa Eligible", "Golf Community"],
+    images: [
+      "https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=1200",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200",
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200",
+    ],
+    description:
+      "A landscaped four-bedroom villa in Sobha Hartland with a private garden, maid's room, and direct access to the community's lagoon and cycling track. Well suited to a family relocating to Dubai or an investor targeting long-term capital appreciation in MBR City.",
+    featured: true,
+  },
+  {
+    id: "3",
+    slug: "damac-lagoons-townhouse",
+    title: "Three-Bedroom Townhouse, Damac Lagoons",
+    type: "Townhouse",
+    status: "Off-Plan",
+    purpose: "Buy",
+    price: 1980000,
+    currency: "AED",
+    location: "Damac Lagoons",
+    community: "Damac Lagoons",
+    developerSlug: "damac",
+    developerName: "Damac Properties",
+    bedrooms: 3,
+    bathrooms: 4,
+    sizeSqft: 2050,
+    completionDate: "Q4 2027",
+    goldenVisaEligible: false,
+    lifestyleTags: ["Family Living", "Waterfront", "Renovation Opportunity"],
+    paymentPlan: { booking: "10%", underConstruction: "60%", handover: "30%" },
+    images: [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200",
+      "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1200",
+      "https://images.unsplash.com/photo-1600607688969-a5bfcd646154?w=1200",
+    ],
+    description:
+      "A Mediterranean-themed three-bedroom townhouse in the lagoon-facing cluster of Damac Lagoons, on a staged payment plan through to Q4 2027 handover. Positioned for buyers targeting capital appreciation ahead of completion.",
+    featured: true,
+  },
+  {
+    id: "4",
+    slug: "business-bay-1-bed-rent",
+    title: "One-Bedroom Apartment, Business Bay — For Rent",
+    type: "Apartment",
+    status: "Ready",
+    purpose: "Rent",
+    price: 95000,
+    currency: "AED",
+    location: "Business Bay",
+    community: "Business Bay",
+    bedrooms: 1,
+    bathrooms: 2,
+    sizeSqft: 810,
+    goldenVisaEligible: false,
+    lifestyleTags: ["Metro Access", "Corporate Rental Suitable"],
+    images: [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=1200",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=1200",
+      "https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?w=1200",
+    ],
+    description:
+      "A well-maintained one-bedroom apartment with canal views, walking distance to Business Bay metro station. Available for immediate move-in, unfurnished, with one covered parking space.",
+    featured: false,
+  },
+  {
+    id: "5",
+    slug: "downtown-dubai-2-bed-rent",
+    title: "Two-Bedroom Apartment, Downtown Dubai — For Rent",
+    type: "Apartment",
+    status: "Ready",
+    purpose: "Rent",
+    price: 175000,
+    currency: "AED",
+    location: "Downtown Dubai",
+    community: "Downtown Dubai",
+    developerSlug: "emaar",
+    developerName: "Emaar Properties",
+    bedrooms: 2,
+    bathrooms: 3,
+    sizeSqft: 1420,
+    goldenVisaEligible: false,
+    lifestyleTags: ["Luxury", "Family Living", "Metro Access"],
+    images: [
+      "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1200",
+      "https://images.unsplash.com/photo-1616137466211-f939a420be84?w=1200",
+      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200",
+    ],
+    description:
+      "A Burj Khalifa-facing two-bedroom in a well-managed Downtown building, partially furnished, available on a 12-month contract. Ideal for a corporate relocation.",
+    featured: false,
+  },
+  {
+    id: "6",
+    slug: "dubai-hills-golf-suite-off-plan",
+    title: "One-Bedroom Golf-Facing Suite, Dubai Hills Estate",
+    type: "Apartment",
+    status: "Off-Plan",
+    purpose: "Buy",
+    price: 1350000,
+    currency: "AED",
+    location: "Dubai Hills Estate",
+    community: "Dubai Hills Estate",
+    developerSlug: "emaar",
+    developerName: "Emaar Properties",
+    bedrooms: 1,
+    bathrooms: 2,
+    sizeSqft: 780,
+    completionDate: "Q2 2028",
+    goldenVisaEligible: false,
+    lifestyleTags: ["Golf Community", "High Yield", "Short-Term Rental Suitable"],
+    paymentPlan: { booking: "10%", underConstruction: "50%", handover: "40%" },
+    images: [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?w=1200",
+      "https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=1200",
+      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=1200",
+    ],
+    description:
+      "A golf-course-facing one-bedroom suite in a new Emaar release in Dubai Hills Estate, well suited to holiday-home operators given proximity to the mall, park and golf club.",
+    featured: false,
+  },
+];
+
+export function getPropertyBySlug(slug: string) {
+  return properties.find((p) => p.slug === slug);
+}
+
+export function getSimilarProperties(current: Property, limit = 3) {
+  return properties
+    .filter((p) => p.id !== current.id && p.community === current.community)
+    .concat(properties.filter((p) => p.id !== current.id && p.community !== current.community))
+    .slice(0, limit);
+}
+
+export function getFeaturedProperties() {
+  return properties.filter((p) => p.featured);
+}

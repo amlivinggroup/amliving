@@ -1,0 +1,13 @@
+import { defineField, defineType } from "sanity";
+
+export default defineType({
+  name: "careerRole",
+  title: "Open Role",
+  type: "document",
+  fields: [
+    defineField({ name: "title", type: "string" }),
+    defineField({ name: "department", type: "string" }),
+    defineField({ name: "description", type: "text" }),
+    defineField({ name: "active", type: "boolean", initialValue: true }),
+  ],
+});

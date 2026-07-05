@@ -1,0 +1,51 @@
+import { defineField, defineType } from "sanity";
+
+export default defineType({
+  name: "property",
+  title: "Property",
+  type: "document",
+  fields: [
+    defineField({ name: "title", type: "string", validation: (r) => r.required() }),
+    defineField({ name: "slug", type: "slug", options: { source: "title" }, validation: (r) => r.required() }),
+    defineField({ name: "type", type: "string", options: { list: ["Apartment", "Villa", "Townhouse", "Penthouse", "Commercial"] } }),
+    defineField({ name: "status", type: "string", options: { list: ["Ready", "Off-Plan"] } }),
+    defineField({ name: "purpose", type: "string", options: { list: ["Buy", "Rent"] } }),
+    defineField({ name: "price", type: "number" }),
+    defineField({ name: "currency", type: "string", initialValue: "AED" }),
+    defineField({ name: "location", type: "string" }),
+    defineField({ name: "community", type: "string" }),
+    defineField({ name: "developer", type: "reference", to: [{ type: "developer" }] }),
+    defineField({ name: "bedrooms", type: "number" }),
+    defineField({ name: "bathrooms", type: "number" }),
+    defineField({ name: "sizeSqft", type: "number" }),
+    defineField({ name: "completionDate", type: "date" }),
+    defineField({ name: "serviceChargeSqft", type: "number" }),
+    defineField({ name: "rentalEstimateAed", type: "number" }),
+    defineField({ name: "expectedYieldPct", type: "number" }),
+    defineField({
+      name: "paymentPlan",
+      type: "object",
+      fields: [
+        { name: "booking", type: "string" },
+        { name: "underConstruction", type: "string" },
+        { name: "handover", type: "string" },
+      ],
+    }),
+    defineField({ name: "goldenVisaEligible", type: "boolean", initialValue: false }),
+    defineField({
+      name: "lifestyleTags",
+      type: "array",
+      of: [{ type: "string" }],
+      options: {
+        list: ["Waterfront", "Family Living", "High Yield", "Luxury", "Branded Residence", "Golf Community", "Beach Access", "Metro Access", "Short-Term Rental Suitable", "Golden Visa Eligible", "Corporate Rental Suitable", "Renovation Opportunity"],
+      },
+    }),
+    defineField({ name: "images", type: "array", of: [{ type: "image" }] }),
+    defineField({ name: "videoUrl", type: "url" }),
+    defineField({ name: "floorPlans", type: "array", of: [{ type: "file" }] }),
+    defineField({ name: "brochure", type: "file" }),
+    defineField({ name: "description", type: "text" }),
+    defineField({ name: "featured", type: "boolean", initialValue: false }),
+    defineField({ name: "publishedAt", type: "datetime" }),
+  ],
+});
